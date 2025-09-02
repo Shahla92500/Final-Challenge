@@ -1,0 +1,138 @@
+<html>
+    <head>
+        <script src="https://code.iconify.design/2/2.2.1/iconify.min.js"></script>       
+        <!-- Fonts & Icons -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <!-- Navigation bar -->
+        <header>
+            <nav class="navbar" role="navigation" aria-label="Primary">
+                <a class="skip-nav-link" href="#main">Skip to main content</a>
+                <div class="logo">
+                    <span class="iconify icon" data-icon="healthicons:drone-outline"></span>
+                    <p class="logo-text">Skynet Eats</p>
+                </div>
+                <ul class="nav-links">
+                    <li><a class="nav-link" href="index.html">Home</a></li>
+                    <li><a class="nav-link" href="#">About</a></li>
+                    <li><a class="nav-link" href="#">Contact</a></li>
+                    <li><a class="nav-link" href="#">Sign up</a></li>
+                </ul>
+            </nav>
+        </header>
+        <!-- Main content -->
+        <main id="main">
+            <!-- Hero section -->
+            <section class="hero-section" aria-labelledby="hero-heading">
+                <img class="hero-image" src="image/hero-image.jpg" alt="Food delivery drone saying 'I come with peas'." />
+                <div>
+                    <h1 id="hero-heading" class="hero-heading">Skynet <span>Eats</span></h1>
+                    <p class="hero-text">Grocery delivery straight to your... window!</p>
+                    <a class="hero-link" href="#">Order Now</a>
+                </div>
+            </section>
+    
+            <!-- Info section -->
+            <section class="info-section" aria-labelledby="info-heading">
+                <div class="info">
+                    <h2 id="info-heading" class="info-heading">Food Delivery Service</h2>
+                    <p>Is it a bird? Is it a plane? None of the above. It’s a drone on its way to you with your tasty groceries! If you don’t want fast food, but you want your food fast, <a href="#">check out our partnered shops here</a>.</p>
+                </div>
+                <ul class="statistics" aria-label="Company statistics">
+                    <img class="info-image" src="image/pal9000.jpg" alt="A flying Skynet drone." />
+                    <li class="stat">
+                        <h3 class="stat-heading">Drones🤖</h3>
+                        <p class="stat-number">+4000</p>
+                    </li>
+                    <li class="stat">
+                        <h3 class="stat-heading">Customers🧑🏽</h3>
+                        <p class="stat-number">+120 000</p>
+                    </li>
+                    <li class="stat">
+                        <h3 class="stat-heading">Cat conflicts🐱</h3>
+                        <p class="stat-number">~70</p>
+                    </li>
+                </ul>
+            </section>
+        
+            <!-- About section -->
+            <section class="about-section" aria-labelledby="about-heading">
+                <div class="about">
+                    <h2 id="about-heading" class="about-heading">About <span>Us</span></h2>
+                    <p class="about-text">Skynet was founded by Ariana Grande, a true pioneer in the field of AI and robotics.🦾 Our purpose is to serve humans and we realized that we’re driving humans around, we’re walking their bio-pets, why not feed them too?</p>
+                    <p>If you want to know more, head over to our about page!</p>
+                    <div class="about-link">
+                        <a href="#">About Skynet</a>
+                    </div>
+                </div>
+            </section>
+        
+            <!-- Form section -->
+            <section class="form-section" aria-labelledby="whats-next-heading">
+                <form aria-describedby="signup-help" novalidate>
+                    <h2 id="whats-next-heading" class="form-heading">What's Next?</h2>
+                    <p id="signup-help" class="visually-hidden">Want pizza through your window?🍕 Enter your full name and email to receive a notification when the service is available.</p>
+                    <label for="name">Full name</label>
+                    <input class="input" id="name" name="name" type="text" placeholder="Ariana Regular" aria-describedby="signup-help"/>
+                    <label for="email">Email</label>
+                    <input class="input" id="email" name="email" type="email" placeholder="ariana.regular@gmail.com"
+                            aria-describedby="signup-help" inputmode="email" autocomplete="email">
+                    <button class="submit-button" type="button" onclick="submitForm()">Notify me</button>
+                </form>
+            </section>
+            <!-- Contact Form section -->
+    <!-- <body class="contact-page"> -->
+
+            <section class="contact-form-section" aria-labelledby="contact-heading">
+                <form aria-describedby="contact-help" novalidate>
+                    <h2 id="contact-heading" class="contact-form-heading">Reach <span>Out</span></h2>
+
+                    <div class="contact-form-intro">Curious about something? Complete these fields and "get in touch", as you humans say. 🤙
+                    <!-- <div id="contact-help" class="visually-hidden"> All fields are optional unless marked required.     --> 
+                    </div>
+                    <label for="fname">Full name</label>
+                    <input class="contact-input" id="fname" type="text" placeholder="Maria Example" />
+                    <label for="emails">Email</label>
+                    <input class="contact-input" id="emails" name="emails" type="email" placeholder="maria.example@gmail.com"
+       inputmode="email" autocomplete="email">
+                    <lable for="messages">Message</lable>
+                    <textarea class="contact-textarea" id="messages" name="messages" rows="4" placeholder="Write your message here..."></textarea>
+                    <button class="contact-submit-button" type="button" onclick="submitForm()">Send your message 🎉</button>
+                </form>
+                <img class="contact-image" src="image/human-robot-hand.png" alt="ahand of haman and robot - try to reaching together"/>
+            </section>           
+        </main>
+        
+        <!-- Footer -->
+        <footer class="footer">
+            <ul class="social-links">
+                <li><a class="social-link" href="#">
+                    <ion-icon class="icon" name="logo-facebook"></ion-icon>
+                    <p>Facebook</p>
+                </a><li>
+                <li><a class="social-link" href="#">
+                    <ion-icon class="icon" name="logo-instagram"></ion-icon>
+                    <p>Instagram</p>
+                </a><li>
+                <li><a class="social-link" href="#">
+                    <ion-icon class="icon" name="logo-linkedin"></ion-icon>
+                    <p>LinkedIn</p>
+                </a><li>
+                <li><a class="social-link" href="#">
+                    <ion-icon class="icon" name="logo-twitter"></ion-icon>
+                    <p>Twitter</p>
+                </a><li>
+            </ul>
+        </footer>
+        
+        <script src="index.pack.js"></script>
+        <!-- The two scripts below import the icons we use in our footer -->
+        <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+        <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+    </body>
+</html>
